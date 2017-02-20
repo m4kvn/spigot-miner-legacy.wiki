@@ -1,13 +1,9 @@
-### Command
-
 | Command | Description |
 | :------ | :---------- |
 | /am on | Turn on AllMining's function |
 | /am off | Turn off AllMining's function |
 
 ***
-
-### コマンド
 
 | コマンド | 説明 |
 | :---- | :--- |
