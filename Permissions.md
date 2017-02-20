@@ -1,5 +1,3 @@
-# English
-
 ## Permission Set
 
 | Permission | Description | Default |
@@ -17,8 +15,6 @@
 | allmining.command.off | Allow use of am off command | true |
 
 ***
-
-# 日本語
 
 ## Permission セット
 
