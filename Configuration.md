@@ -1,5 +1,3 @@
-# English
-
 The configuration file is created in json format.
 
 You can change the setting by editing with a text editor or the like.
@@ -67,8 +65,6 @@ You can change the setting by editing with a text editor or the like.
 ```
 
 ***
-
-# 日本語
 
 設定ファイルが Json 形式で作成されます。
 
